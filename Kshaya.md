@@ -1,6 +1,6 @@
 
 ***
-# Kshaya
+# Kshaya: The Diplomat Rogue
 ***
 ### Status
 * **Health**: Alive
