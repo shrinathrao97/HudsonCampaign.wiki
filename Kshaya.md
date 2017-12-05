@@ -6,7 +6,28 @@
 * **Health**: Alive
 * **Group**: Main Crew
 * **Race**: Earth Genasi
+* **Played By**: Shrinath Rao
+* **Associations**: Order of the Fang, Crew
+
+### Weaponry and Smithing
+Kshaya takes a particular liking to poisons, blades. His current set of main weapons are:
+* Vajra: A Thundering +1 Scimitar
+* Mezurashi: An Unusual Shortsword the Nebulan used
+* Nimisha: A set of teleporting rings connected to a fancy dagger dropped by Olia's guard.
+
+Kshaya also is a beginner smith. He keeps a smithing notebook with things he has seen and things he designed/would like to design. The notebook is located [here](https://github.com/shrinathrao97/HudsonCampaign/blob/master/Kshaya/Kshaya_Smiths_Notebook).
 
 ### Summary
 
-A serious and logical Earth Genasi from Mythalias who is one of the two main characters of the campaign. With a very serious and logical take to situations, Kshaya is generally a good problem solver who strives to take the diplomatic approach to most issues and problems. Family is very near and dear to Kshaya and he will do anything he can to protect his crew and party- even if it means costing him his life.  
+A serious and logical Earth Genasi from Mythalias who is one of the two main characters of the campaign. With a very serious and logical take to situations, Kshaya is generally a good problem solver who strives to take the diplomatic, peaceful approach to most issues and problems but if there is no other recourse, he is skilled with his blades and subterfuge. From the beginning of the campaign, Kshaya took an interest in learning about his strange powers and in the arts of blacksmithing. However, his true priorities and interests lie with his new family, and he will do anything he can to protect his crew and party- even if it means costing him his life.
+
+### Background
+
+Born and orphaned in the slums of Warlington in Mythalias, Kshaya and his friend John learned how to survive through situations he could not normally get through with just his brute force whether it be with underground crime or with upper class citizens finding someone to blame for their mistakes. Seeing Kshaya's potential as a child, he was quickly recruited in to the Order of the Fang and was trained extensively in the arts of subterfuge but also began training in assassination. 
+
+The Order is an organization that specializes in political influence. In the times of need for not only the organization, but also the country and the world, agents have been known to make appearance in courts and in political meetings to influence policy for the benefit of the world as they see fit. While agents can generally be quite persuasive if they need to be, most kings and queens are happy to have agents at court due to the expertise they provide whether it be for law making or for war planning and strategizing. However, that is assuming that they agent's mission is not regicide of any kind.
+
+At the age of 15 Kshaya finished his painful and ruthless training in diplomacy and had recieved his callsign and alias, "mamba" and "Duke of Warlington" respectively, in the Order; he was fit for missions. However, with this new rank came all the secrecy and compliance that expected with the Order. Failure to follow protocol often resulted in consequences of the mortal kind, such was the case with John, Kshaya's friend. Agents were expected to sever ties with family before their "second birth" in the Order to protect the Order's sensitive information. Kshaya, however, decided to keep secret correspondence with his best friend. When John went mysteriously missing, the extremely hard working Kshaya took formal leave with the Order and left to "clear his mind," but in reality followed some bread crumb trails and hired the crew's boat to help him search for John.
+
+While Kshaya has found a new family in the crew after the events that transpired after Season 1, he has not forgotten the memory of John and hopes to still find him with the help of his new found family once current matters are settled. Although, his hopes of Johns mortal existence are waning since it has been one year since their last contact. John can find anyone, anywhere- it was his speciality.
+
