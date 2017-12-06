@@ -7,7 +7,7 @@
 * **Group**: Main Crew
 * **Race**: Earth Genasi
 * **Played By**: Shrinath Rao
-* **Associations**: Order of the Fang, Crew
+* **Associations**: Order of the Fang, Peregrine Crew
 
 ### Weaponry and Smithing
 Kshaya takes a particular liking to poisons, blades. His current set of main weapons are:
@@ -27,6 +27,6 @@ Born and orphaned in the slums of Warlington in Mythalias, Kshaya and his friend
 
 The Order of the Fang is an organization that specializes in political influence. In the times of need for not only the organization, but also the country and the world, agents have been known to make appearance in courts and in political meetings to influence policy for the benefit of the world as they see fit. While agents can generally be quite persuasive if they need to be, most kings and queens are happy to have agents at court due to the expertise they provide whether it be for law making or for war planning and strategizing. However, that is assuming that they agent's mission is not regicide of any kind.
 
-At the age of 15 Kshaya finished his painful and ruthless training in diplomacy and had recieved his callsign and alias, "mamba" and "Duke of Warlington" respectively. However, with this new rank came all the secrecy and compliance that expected with the Order. Agents were expected to sever ties with family before their "second birth" in the Order to protect the Order's sensitive information and failure to follow protocol often resulted in people going missing. Kshaya, however, decided to keep secret correspondence with his best friend. When John went mysteriously missing, the extremely hard working Kshaya took formal leave with the Order and left to "clear his mind," but in reality, he now had some time to follow the bread crumb trails and hired the crew's boat to help him search for John.
+At the age of 15 Kshaya finished his painful and ruthless training in diplomacy and had recieved his callsign and alias, "mamba" and "Duke of Warlington" respectively. However, with this new rank came all the secrecy and compliance that expected with the Order. Agents were expected to sever ties with family before their "second birth" in the Order to protect the Order's sensitive information and failure to follow protocol often resulted in people going missing. Kshaya, however, decided to keep secret correspondence with his best friend. When John went mysteriously missing, the extremely hard working Kshaya took formal leave with the Order and left to "clear his mind," but in reality, he now had some time to follow the bread crumb trails and hired the Peregrine crew's boat to help him search for John. He later joined the Peregrine Crew.
 
-While Kshaya has found a new family in the crew after the events that transpired after Season 1, he has not forgotten the memory of John and hopes to still find him with the help of his new found family once current matters are settled. Since John's speciality was contact and finding people, his hopes of John's mortal existence are waning, but Kshaya still hopes to find a letter from John mysteriously in his pack one day.
+While Kshaya has found a new family in the Peregrine crew after the events that transpired after Season 1, he has not forgotten the memory of John and hopes to still find him with the help of his new found family once current matters are settled. Since John's speciality was contact and finding people, his hopes of John's mortal existence are waning, but Kshaya still hopes to find a letter from John mysteriously in his pack one day.
