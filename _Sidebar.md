@@ -1,3 +1,4 @@
+<!-- PLAYER CHARACTERS -->
 <details>
 <summary> Player Characters </summary>
 
@@ -6,6 +7,8 @@
 
 </details>
 
+
+<!-- PLACES -->
 <details>
 <summary> Places </summary>
 
@@ -13,8 +16,9 @@
 
 </details>
 
-<details>
 
+<!-- SEASON SUMMARIES -->
+<details>
 <summary> Season Summaries </summary>
 
   * [Season 1](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-1-Summary)
@@ -23,6 +27,8 @@
 
 </details>
 
+
+<!-- UNIQUE MECHANICS CHANGES -->
 <details>
 <summary> Unique Mechanics Changes </summary>
 
