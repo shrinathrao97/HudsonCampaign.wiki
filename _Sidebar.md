@@ -15,12 +15,50 @@
 <!-- ------------ACTUAL CODE------------ -->
 
 
+
 <!-- PLAYER CHARACTERS -->
 <details>
 <summary> Player Characters </summary>
 
   * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
   * [Eaglor](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor)
+
+</details>
+
+
+
+<!-- CREW NPCS -->
+<details>
+<summary> Crew NPCs </summary>
+
+  * Captain Bonaparte
+  * Johnathan
+  * Sangene
+  * Dave
+
+</details>
+
+
+
+<!-- OTHER NPCs -->
+<details>
+<summary> Other NPCs </summary>
+
+  * Wilson Gru
+  * Urthan Gru
+  * Joanna Gru
+
+</details>
+
+
+
+<!-- ENEMIES -->
+<details>
+<summary> Enemies </summary>
+
+  * Nebulan
+  * Olia Farnsworth
+  * Dopplegangers
 
 </details>
 
