@@ -64,9 +64,9 @@
 
 
 
-<!-- PLACES -->
+<!-- LOCATIONS -->
 <details>
-<summary> Places </summary>
+<summary> Locations </summary>
 
   * [Narial](https://github.com/shrinathrao97/HudsonCampaign/wiki/Narial)
 
