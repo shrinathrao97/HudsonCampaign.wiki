@@ -52,9 +52,9 @@
 
 
 
-<!-- ENEMIES -->
+<!-- ENEMY NPCs -->
 <details>
-<summary> Enemies </summary>
+<summary> Enemy NPCs </summary>
 
   * Nebulan
   * Olia Farnsworth
