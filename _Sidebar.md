@@ -1,3 +1,20 @@
+<!-- Please follow this convention when adding new topics to the side bar (ignore comment tag): -->
+
+<!-- TITLE                                   -->
+<!-- <details>                               -->
+<!-- <summary> TITLE </summary>              -->
+   
+<!--  * Page 1                               -->
+<!--  * Page 2                               -->
+
+<!-- </details>                              -->
+
+
+
+
+<!-- ------------ACTUAL CODE------------ -->
+
+
 <!-- PLAYER CHARACTERS -->
 <details>
 <summary> Player Characters </summary>
@@ -6,6 +23,7 @@
   * [Eaglor](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor)
 
 </details>
+
 
 
 <!-- PLACES -->
@@ -17,6 +35,7 @@
 </details>
 
 
+
 <!-- SEASON SUMMARIES -->
 <details>
 <summary> Season Summaries </summary>
@@ -26,6 +45,7 @@
   * [Season 3](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-3-Summary)
 
 </details>
+
 
 
 <!-- UNIQUE MECHANICS CHANGES -->
