@@ -21,7 +21,7 @@
 <summary> Player Characters </summary>
 
   * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
-  * [Eaglor](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor)
+  * [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor)
 
 </details>
 
@@ -31,8 +31,8 @@
 <details>
 <summary> Crew NPCs </summary>
 
-  * Captain Bonaparte
-  * Johnathan
+  * Captain Bonaparte Sorrentino
+  * Jonathan
   * Sangene
   * Dave
 
@@ -56,9 +56,9 @@
 <details>
 <summary> Enemy NPCs </summary>
 
-  * Nebulan
-  * Olia Farnsworth
-  * Dopplegangers
+  * Nebulin
+  * Olia Fornsworth
+  * Dopples
 
 </details>
 
@@ -93,6 +93,7 @@
   * Progression and Leveling
   * Class Agnosticism
   * Eaglor Beast Kin
+  * Kshaya Faded Thief
   * Kshaya Blacksmith
   * Health
 
