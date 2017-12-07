@@ -1,6 +1,6 @@
 
 ***
-# Captain Bonaparte Sorrentino: The Peregrine Captain
+# Captain Bonaparte Sorrentino: The Captain
 ***
 
 ### Status
