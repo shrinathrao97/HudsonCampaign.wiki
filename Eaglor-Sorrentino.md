@@ -19,4 +19,4 @@ Is a bird.
 * +1 Elven Bow
 
 ### Background
-Was an egg, now is bird.
+Was an egg, now is bird. May or may not have brain
