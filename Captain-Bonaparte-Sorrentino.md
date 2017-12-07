@@ -1,6 +1,6 @@
 
 ***
-# Captain Bonaparte Sorrentino: The Diplomat
+# Captain Bonaparte Sorrentino: The Peregrine Captain
 ***
 
 ### Status
