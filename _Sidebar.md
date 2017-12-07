@@ -38,6 +38,7 @@
   * Xander The Mage
   * Tharish Garelt
   * Volune Variband
+  * Derenal
 
 <details>
 <summary> Peregrine Crew NPCs </summary>
@@ -46,6 +47,7 @@
   * Jonathan
   * Sangene
   * Dave
+  * Kalen
 
 </details>
 
@@ -72,6 +74,20 @@
   * Fharlanghn
   * Riarden Nailo
   * Alys The Inn Keep
+  * Peter the Barmate
+
+</details>
+&nbsp;
+
+
+
+<!-- Broad Topics -->
+<details>
+<summary> Broad Topics </summary>
+
+  * The Void
+  * The Border-Ethereal
+  * Ethereal
 
 </details>
 &nbsp;
@@ -99,6 +115,9 @@
   * Alexis Gran
   * Serelas Ilirya
   * Kirshinel Garelt
+  * Jace
+  * Dahalis
+  * Scott and Bar, The Castle Guards
 
 </details>
 &nbsp;
@@ -108,6 +127,19 @@
 <!-- LOCATIONS -->
 <details>
 <summary> Locations </summary>
+
+<details>
+<summary> Island </summary>
+
+  * Peregrine Camp
+  * Bug Ruins
+  * Bird Camp
+  * Snake Temple
+  * Rat Temple
+  * Bear City
+  * Nebulan Tower
+
+</details>
 
 <details>
 <summary> Foran </summary>
@@ -130,6 +162,13 @@
 <summary> Mythalias </summary>
 
   * Warlington
+
+</details>
+
+<details>
+<summary> Phinaran </summary>
+
+
 
 </details>
 
