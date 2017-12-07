@@ -35,7 +35,7 @@
 
 <summary> Crew NPCs </summary>
 
-  * Captain Bonaparte Sorrentino
+  * [Bonaparte Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Captain-Bonaparte-Sorrentino)
   * Jonathan
   * Sangene
   * Dave
