@@ -12,6 +12,7 @@
 
 ### Summary
 Is a bird.
+Wielder of the &#967;-Blade.
 
 ### Weaponry and Magic Items
 * Decanter of Endless Water
