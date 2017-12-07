@@ -29,16 +29,14 @@
 
 <!-- ALLY NPCS -->
 <details>
-<summary> Ally NPCs </summary>
-  <details>
-  <summary> Crew NPCs </summary>
-
+<summary>   Ally NPCs </summary>
+  
+* Crew NPCs
   * Captain Bonaparte Sorrentino
   * Jonathan
   * Sangene
   * Dave
 
-  </details>
 </details>
 
 
