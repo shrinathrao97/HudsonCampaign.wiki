@@ -151,9 +151,9 @@
 
 
 
-<!-- UNIQUE MECHANICS CHANGES AND CONCEPTS-->
+<!-- UNIQUE MECHANICS CHANGES-->
 <details>
-<summary> Unique Mechanics Changes And Concepts </summary>
+<summary> Unique Mechanics Changes </summary>
 
   * Progression and Leveling
   * Class Agnosticism
