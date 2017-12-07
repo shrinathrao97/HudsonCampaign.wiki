@@ -34,6 +34,7 @@
 <details>
 
 <summary> Crew NPCs </summary>
+
   * Captain Bonaparte Sorrentino
   * Jonathan
   * Sangene
