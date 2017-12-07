@@ -2,12 +2,15 @@
 ***
 # Kshaya: The Diplomat
 ***
-
-### Status
-* **Health**: Alive
+### Info
+* **Status**: Alive
 * **Race**: Earth Genasi
 * **Played By**: Shrinath Rao
 * **Associations**: Order of the Fang, Peregrine Crew
+* **Height**: 5'11'
+* **Eyes**: Tan
+* **Skin**: Matte Clay
+* **Hair**: Black, Anakin-Cut
 
 ### Weaponry and Smithing
 Kshaya takes a particular liking to poisons, blades. His current set of main weapons are:
@@ -18,11 +21,9 @@ Kshaya takes a particular liking to poisons, blades. His current set of main wea
 Kshaya also is a beginner smith. He keeps a smithing notebook with things he has seen and things he designed/would like to design. The notebook is located [here](https://github.com/shrinathrao97/HudsonCampaign/blob/master/Kshaya/Kshaya_Smiths_Notebook).
 
 ### Summary
-
 A serious Earth Genasi from Mythalias who is one of the two main characters of the campaign. With a very logical take to most situations, Kshaya is generally a good problem solver who strives to take the diplomatic, peaceful approach to most issues and problems but if there is no other recourse, he is skilled with his blades and subterfuge. From the beginning of the campaign, Kshaya took an interest in learning about his strange powers and in the arts of blacksmithing. However, his true priorities and interests lie with his new family, and he will do anything he can to protect his crew and party- even if it means costing him his life.
 
 ### Background
-
 Born and orphaned in the slums of Warlington in Mythalias, Kshaya and his friend John learned how to survive through situations he could not normally get through with just his brute force whether it be with underground crime or with upper class citizens finding someone to blame for their mistakes. Seeing Kshaya's potential as a child, he was quickly recruited in to the Order of the Fang and was trained extensively in the arts of subterfuge but also began training in assassination. 
 
 The Order of the Fang is an organization that specializes in political influence. In the times of need for not only the organization, but also the country and the world, agents have been known to make appearance in courts and in political meetings to influence policy for the benefit of the world as they see fit. While agents can generally be quite persuasive if they need to be, most kings and queens are happy to have agents at court due to the expertise they provide whether it be for law making or for war planning and strategizing. However, that is assuming that they agent's mission is not regicide of any kind.
