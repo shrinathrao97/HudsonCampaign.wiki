@@ -2,6 +2,7 @@
 ***
 # Kshaya: The Diplomat
 ***
+
 ### Status
 * **Health**: Alive
 * **Race**: Earth Genasi
