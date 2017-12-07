@@ -4,7 +4,6 @@
 ***
 ### Status
 * **Health**: Alive
-* **Group**: Main Crew
 * **Race**: Earth Genasi
 * **Played By**: Shrinath Rao
 * **Associations**: Order of the Fang, Peregrine Crew
