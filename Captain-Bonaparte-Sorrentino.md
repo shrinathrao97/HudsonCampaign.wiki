@@ -12,6 +12,11 @@
 * **Associations**: Peregrine Crew
 * **Eyes**: Brown
 
+### Noteworthy Items
+* Obelisk of the Narial Mansion
+* Somewhat Warm Ring
+* Medallion of the Natural Circle
+
 ### Family
 * **Bonaparte Sorrentino**
   * Eaglor Sorrentino (Adopted)
