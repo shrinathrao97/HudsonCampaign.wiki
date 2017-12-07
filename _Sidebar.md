@@ -132,11 +132,7 @@
 <summary> Island </summary>
 
   * Peregrine Camp
-  * Bug Ruins
-  * Bird Camp
-  * Snake Temple
-  * Rat Temple
-  * Bear City
+  * Animal Temples
   * Nebulan Tower
 
 </details>
