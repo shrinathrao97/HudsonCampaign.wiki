@@ -25,13 +25,19 @@
 
 </details>
 
-
+&nbsp;
 
 <!-- ALLY NPCS -->
 <details>
-<summary>   Ally NPCs </summary>
-  
-* Crew NPCs
+<summary> Ally NPCs </summary>
+<details>
+<summary> Crew NPCs </summary>
+  * Captain Bonaparte Sorrentino
+  * Jonathan
+  * Sangene
+  * Dave
+</details>
+
   * Captain Bonaparte Sorrentino
   * Jonathan
   * Sangene
@@ -39,7 +45,7 @@
 
 </details>
 
-
+&nbsp;
 
 <!-- OTHER NPCs -->
 <details>
@@ -51,7 +57,7 @@
 
 </details>
 
-
+&nbsp;
 
 <!-- ENEMY NPCs -->
 <details>
@@ -63,7 +69,7 @@
 
 </details>
 
-
+&nbsp;
 
 <!-- LOCATIONS -->
 <details>
@@ -73,7 +79,7 @@
 
 </details>
 
-
+&nbsp;
 
 <!-- SEASON SUMMARIES -->
 <details>
@@ -85,7 +91,7 @@
 
 </details>
 
-
+&nbsp;
 
 <!-- UNIQUE MECHANICS CHANGES -->
 <details>
