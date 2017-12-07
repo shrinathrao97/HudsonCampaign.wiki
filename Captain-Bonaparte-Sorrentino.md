@@ -14,7 +14,7 @@
 
 ### Family
 * **Bonaparte Sorrentino**
- * Eaglor Sorrentino (Adopted)
+  * Eaglor Sorrentino (Adopted)
 
 ### Connections
 * Nadile Canadiel
