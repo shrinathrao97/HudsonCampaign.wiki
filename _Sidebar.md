@@ -60,7 +60,7 @@
   * Birdman
 
 </details>
-
+^
 </details>
 &nbsp;
 
@@ -138,7 +138,7 @@
 </details>
 
 <details>
-<summary> Foran </summary>
+<summary> Fhoran </summary>
 
   * [Narial](https://github.com/shrinathrao97/HudsonCampaign/wiki/Narial)
 
@@ -167,7 +167,7 @@
 
 
 </details>
-
+^
 </details>
 &nbsp;
 
