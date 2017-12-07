@@ -57,8 +57,8 @@
 <summary> Enemy NPCs </summary>
 
   * Nebulin
-  * Olia Fornsworth
-  * Dopples
+  * Olia Forsworth
+  * The Dopples
 
 </details>
 
