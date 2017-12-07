@@ -4,15 +4,19 @@
 ***
 ### Info
 * **Status**: Alive
-* **Race**: Aarakocra
+* **Race**: Aarakocra, Male
 * **Played By**: Addison Dobias
 * **Associations**: Peregrine Crew
+* **Height**: 6'0''
+* **Feathers**: White
 
 ### Summary
 Is a bird.
 
 ### Weaponry and Magic Items
-* Decanter of Endless Water:
-* 
+* Decanter of Endless Water
+* Nebulin Dagger
+* +1 Elven Bow
 
 ### Background
+Was an egg, now is bird.
