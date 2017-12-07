@@ -2,7 +2,7 @@
 ***
 # Eaglor Sorrentino: The Bird Brain
 ***
-### Info:
+### Info
 * **Status**: Alive
 * **Race**: Aarakocra
 * **Played By**: Addison Dobias
