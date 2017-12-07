@@ -27,9 +27,9 @@
 
 
 
-<!-- CREW NPCS -->
+<!-- ALLY NPCS -->
 <details>
-<summary> Crew NPCs </summary>
+<summary> Ally NPCs </summary>
 
   * Captain Bonaparte Sorrentino
   * Jonathan
