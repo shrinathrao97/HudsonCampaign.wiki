@@ -2,8 +2,8 @@
 ***
 # Eaglor Sorrentino: The Bird Brain
 ***
-### Status:
-* **Health**: Alive
+### Info:
+* **Status**: Alive
 * **Race**: Aarakocra
 * **Played By**: Addison Dobias
 * **Associations**: Peregrine Crew
