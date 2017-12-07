@@ -12,7 +12,8 @@
 
 
 
-<!-- ------------ACTUAL CODE------------ -->
+
+<!-- ------------ACTUAL CODE BELOW------------ -->
 
 
 
@@ -24,16 +25,22 @@
   * [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor)
 
 </details>
-
 &nbsp;
+
+
 
 <!-- ALLY NPCS -->
 <details>
 <summary> Ally NPCs </summary>
 
-<details>
+  * Tushar Doomcroaker
+  * Jade
+  * Xander The Mage
+  * Tharish Garelt
+  * Volune Variband
 
-<summary> Crew NPCs </summary>
+<details>
+<summary> Peregrine Crew NPCs </summary>
 
   * [Bonaparte Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Captain-Bonaparte-Sorrentino)
   * Jonathan
@@ -42,21 +49,34 @@
 
 </details>
 
+<details>
+<summary> Island Family </summary>
+  
+  * Wilson Grou
+  * Urthan Grou
+  * Joanna Grou
+  * Birdman
+
 </details>
 
+</details>
 &nbsp;
+
+
 
 <!-- OTHER NPCs -->
 <details>
 <summary> Other NPCs </summary>
 
-  * Wilson Gru
-  * Urthan Gru
-  * Joanna Gru
+  * Urth The Rat
+  * Fharlanghn
+  * Riarden Nailo
+  * Alys The Inn Keep
 
 </details>
-
 &nbsp;
+
+
 
 <!-- ENEMY NPCs -->
 <details>
@@ -65,20 +85,58 @@
   * Nebulin
   * Olia Forsworth
   * The Dopples
+  * Nadile Canadiao
 
 </details>
-
 &nbsp;
+
+
+
+<!-- CHARACTERS TO BE -->
+<details>
+<summary> Characters To Be </summary>
+
+  * Alexis Gran
+  * Serelas Ilirya
+  * Kirshinel Garelt
+
+</details>
+&nbsp;
+
+
 
 <!-- LOCATIONS -->
 <details>
 <summary> Locations </summary>
 
+<details>
+<summary> Foran </summary>
+
   * [Narial](https://github.com/shrinathrao97/HudsonCampaign/wiki/Narial)
 
 </details>
 
+<details>
+<summary> Thrash </summary> 
+
+  * Midrian
+  * Ryul-Ryal
+  * Lon-Lupus
+  * Capital City
+
+</details>
+
+<details>
+<summary> Mythalias </summary>
+
+  * Warlington
+
+</details>
+
+</details>
 &nbsp;
+
+
 
 <!-- SEASON SUMMARIES -->
 <details>
@@ -89,12 +147,13 @@
   * [Season 3](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-3-Summary)
 
 </details>
-
 &nbsp;
 
-<!-- UNIQUE MECHANICS CHANGES -->
+
+
+<!-- UNIQUE MECHANICS CHANGES AND CONCEPTS-->
 <details>
-<summary> Unique Mechanics Changes </summary>
+<summary> Unique Mechanics Changes And Concepts </summary>
 
   * Progression and Leveling
   * Class Agnosticism
