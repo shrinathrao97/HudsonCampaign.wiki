@@ -2,7 +2,7 @@
 ***
 # Kshaya: The Diplomat
 ***
-<img src="https://raw.githubusercontent.com/shrinathrao97/HudsonCampaign/master/Storage/Photos/Season%202%20Kshaya.jpg" align="left" width="393" height="600" />
+<img src="https://raw.githubusercontent.com/shrinathrao97/HudsonCampaign/master/Storage/Photos/Season%202%20Kshaya.jpg" align="right" width="393" height="600" />
 
 ### Info
 * **Status**: Alive
@@ -13,7 +13,16 @@
 * **Eyes**: Tan
 * **Skin**: Matte Clay
 * **Hair**: Black, Anakin-Cut
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 ### Weaponry and Smithing
 Kshaya takes a particular liking to poisons, blades. His current set of main weapons are:
 * Vajra: A Thundering +1 Scimitar
