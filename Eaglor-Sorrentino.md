@@ -2,6 +2,9 @@
 ***
 # Eaglor Sorrentino: The Bird Brain
 ***
+
+<img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Season%202%20Eaglor.jpg" align="right" />
+
 ### Info
 * **Status**: Alive
 * **Race**: Aarakocra, Male
@@ -18,6 +21,8 @@ Wielder of the &#967;-Blade.
 * Decanter of Endless Water
 * Nebulin Dagger
 * +1 Elven Bow
+
+<img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Season%203%20Eaglor.jpg" align="left" />
 
 ### Background
 Was an egg, now is bird. May or may not have brain
