@@ -33,12 +33,12 @@
 <details>
 <summary> Ally NPCs </summary>
 
-  * Tushar Doomcroaker
-  * Jade
-  * Xander The Mage
-  * Tharish Garelt
-  * Volune Variband
-  * Derenal
+  * [Tushar Doomcroaker](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tushar-Doomcroaker)
+  * [Jade](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jade)
+  * [Xander](https://github.com/shrinathrao97/HudsonCampaign/wiki/Xander)
+  * [Tharish Garelt](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tharish-Garelt)
+  * [Volune Variband](https://github.com/shrinathrao97/HudsonCampaign/wiki/Volune-Variband)
+  * [Derenal](https://github.com/shrinathrao97/HudsonCampaign/wiki/Derenal)
 
 <details>
 <summary> Peregrine Crew NPCs </summary>
