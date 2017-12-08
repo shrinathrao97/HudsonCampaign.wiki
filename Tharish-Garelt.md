@@ -3,9 +3,9 @@
 ***
 
 ### Info
-* **Status**: Unknown
+* **Status**: Alive?
 * **Race**: Human
 * **Played By**: NPC
-* **Associations**: Thrash
+* **Associations**: Thrash, The Sting
 
 ### Summary
