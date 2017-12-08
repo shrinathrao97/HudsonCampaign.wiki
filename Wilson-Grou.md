@@ -6,6 +6,6 @@
 * **Status**: Alive
 * **Race**: Bug-Folk
 * **Played By**: NPC
-* **Associations**: Peregrine Crew
+* **Associations**: Island Family
 
 ### Summary
