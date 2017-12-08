@@ -2,11 +2,12 @@
 ***
 # Kshaya: The Diplomat
 ***
+
 <img src="https://raw.githubusercontent.com/shrinathrao97/HudsonCampaign/master/Storage/Photos/Season%202%20Kshaya.jpg" align="right" width="265" height="400" />
 
 ### Info
 * **Status**: Alive
-* **Race**: Earth Genasi
+* **Race**: Earth Genasi, Male
 * **Played By**: Shrinath Rao
 * **Associations**: Order of the Fang, Peregrine Crew
 * **Height**: 5'11'
