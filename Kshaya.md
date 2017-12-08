@@ -2,6 +2,8 @@
 ***
 # Kshaya: The Diplomat
 ***
+<img src="https://raw.githubusercontent.com/shrinathrao97/HudsonCampaign/master/Storage/Photos/Season%202%20Kshaya.jpg" align="left" width="393" height="600" />
+
 ### Info
 * **Status**: Alive
 * **Race**: Earth Genasi
