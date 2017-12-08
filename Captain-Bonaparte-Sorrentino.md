@@ -3,7 +3,7 @@
 # Bonaparte Sorrentino: The Captain
 ***
 
-![](https://raw.githubusercontent.com/shrinathrao97/HudsonCampaign/master/Photos/Bonaparte.png)
+![Captain Bonaparte](https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Bonaparte.png)
 
 ### Status
 * **Health**: Alive
