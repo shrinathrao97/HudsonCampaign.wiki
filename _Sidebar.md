@@ -129,11 +129,12 @@
 <summary> Locations </summary>
 
 <details>
-<summary> Island </summary>
+<summary> The Unnamed Island </summary>
 
   * Peregrine Camp
   * Animal Temples
-  * Nebulan Tower
+  * The Town in the Mist
+  * The Nebulin's Clock Tower
 
 </details>
 
