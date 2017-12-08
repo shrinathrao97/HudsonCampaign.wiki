@@ -13,16 +13,7 @@
 * **Eyes**: Tan
 * **Skin**: Matte Clay
 * **Hair**: Black, Anakin-Cut
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 ### Weaponry and Smithing
 Kshaya takes a particular liking to poisons, blades. His current set of main weapons are:
 * Vajra: A Thundering +1 Scimitar
