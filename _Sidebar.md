@@ -60,7 +60,7 @@
   * Birdman
 
 </details>
-^
+
 </details>
 &nbsp;
 
