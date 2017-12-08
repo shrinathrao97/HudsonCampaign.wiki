@@ -3,7 +3,7 @@
 # Eaglor Sorrentino: The Bird Brain
 ***
 
-<img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Season%202%20Eaglor.jpg" align="right" />
+<img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Season%202%20Eaglor.jpg" align="right" width="282" height="205" />
 
 ### Info
 * **Status**: Alive
