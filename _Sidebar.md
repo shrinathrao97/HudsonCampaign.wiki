@@ -54,10 +54,10 @@
 <details>
 <summary> Island Family </summary>
   
-  * Wilson Grou
-  * Urthan Grou
-  * Joanna Grou
-  * Birdman
+  * [Wilson Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Wilson-Grou)
+  * [Urthan Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Urthan-Grou)
+  * [Joanna Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Joanna-Grou)
+  * [Birdman](https://github.com/shrinathrao97/HudsonCampaign/wiki/Birdman)
 
 </details>
 ^
