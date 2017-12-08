@@ -44,10 +44,10 @@
 <summary> Peregrine Crew NPCs </summary>
 
   * [Bonaparte Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Captain-Bonaparte-Sorrentino)
-  * Jonathan
-  * Sangene
-  * Dave
-  * Kalen
+  * [Jonathan](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jonathan)
+  * [Sangene](https://github.com/shrinathrao97/HudsonCampaign/wiki/Sangene)
+  * [Dave](https://github.com/shrinathrao97/HudsonCampaign/wiki/Dave)
+  * [Kalen](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kalen)
 
 </details>
 
