@@ -131,7 +131,8 @@
 
 <details>
 <summary> The Unnamed Island </summary>
-  * [The Unnamed Island](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unnamed-Island)
+
+  ^ [The Unnamed Island](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unnamed-Island)
 
   * Peregrine Camp
   * Animal Temples
