@@ -71,8 +71,9 @@
 <summary> Other NPCs </summary>
 
   * Urth The Rat
+  * Gru The Rat
   * Fharlanghn
-  * Riarden Nailo
+  * [Riardan Nailo](https://github.com/shrinathrao97/HudsonCampaign/wiki/Riardan-Nailo)
   * Alys The Inn Keep
   * Peter the Barmate
 
@@ -130,6 +131,7 @@
 
 <details>
 <summary> The Unnamed Island </summary>
+  * [The Unnamed Island](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unnamed-Island)
 
   * Peregrine Camp
   * Animal Temples
