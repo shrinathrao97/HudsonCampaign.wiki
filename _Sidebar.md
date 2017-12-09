@@ -151,6 +151,8 @@
 <details>
 <summary> Thrash </summary> 
 
+  ^ [Thrash](https://github.com/shrinathrao97/HudsonCampaign/wiki/Thrash)
+
   * Midrian
   * Ryul-Ryal
   * Lon-Lupus
