@@ -6,6 +6,43 @@
 .
 
 <details>
+<summary> Campaigns </summary>
+
+<details>
+<summary> The Natural Prison </summary>
+
+Ch-tu
+  * Thri-Kreen (Variant), Female: 
+    * Slowed down from the cold but constantly trying to keep active to keep from freezing.  Ch-tu navigates the perimeter and looks for food and new ways out each hour.  Her pro-active nature has almost made her the defacto leader, and those who work with her are provided for.  However, her strategies are primal as well.  If the week's rations cannot be found, then one of the group is feasted upon.  No exceptions, no arguments.  Being the only one able to create weapons for the group has kept her from losing power, and her skill at hunting and providing helps this, but her real aim is to get out.  One way or another.
+    * Tends to listen well, since knowledge is not her strong suit, and someone else's knowledge could improve her chance of survival.
+    * Preyed upon a noble while hunting.  Was caught and quickly dropped in the nearby gorge.  Suspected of killing numerous other travelers during her hunts.
+
+Ra
+  * Firenewt Warrior, Female
+    * With the intense cold, Ra slowed to a stop.  Aside from occasional eating, Ra is almost always motionless, whether awake or asleep.  The only reason Ra hasn't frozen to death or starved is because her internal heat is like an ever-burning fire for the other survivors.  The group provides for her in realization that they can't NOT have her heat.
+    * Rarely says much and only moves for a few hours each day.  Otherwise, Ra remains still to preserve body heat.  Her main times of help is in emergency situations which require her to come in to the cold for long-distance searches and longer hunting.  She isn't much help with these, but her internal heat helps the group just the same.
+    * 
+
+Hofiba
+  * Kobold, Inventor, Male
+    *  
+
+Aeril
+  * Aarakocra, Male
+    * 
+
+Icithal
+  * Young White Dragon, Female
+    * Tricked to enter the gorge by a group of paladins.  
+
+
+
+</details>
+
+</details>
+
+
+<details>
 <summary> Characters </summary>
 
 <details>
