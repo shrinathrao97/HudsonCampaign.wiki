@@ -3,7 +3,7 @@
 ***
 
 ### Info
-* **Status**: Alive
+* **Status**: Dead 
 * **Race**: Bird Folk
 * **Played By**: NPC
 * **Associations**: Island, Bird Folk
