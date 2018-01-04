@@ -23,7 +23,7 @@
 
   * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
   * [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
-  * [Grey Worm](https://github.com/shrinathrao97/HudsonCampaign/wiki/Gray-Worm)
+  * [Grey Worm](https://github.com/shrinathrao97/HudsonCampaign/wiki/Grey-Worm)
 </details>
 &nbsp;
 
@@ -132,7 +132,7 @@
 <details>
 <summary> The Unnamed Island </summary>
 
-  ^ [The Unnamed Island](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unnamed-Island)
+  * [The Unnamed Island](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unnamed-Island)
 
   * Peregrine Camp
   * Animal Temples
@@ -151,7 +151,7 @@
 <details>
 <summary> Thrash </summary> 
 
-  ^ [Thrash](https://github.com/shrinathrao97/HudsonCampaign/wiki/Thrash)
+  * [Thrash](https://github.com/shrinathrao97/HudsonCampaign/wiki/Thrash)
 
   * Midrian
   * Ryul-Ryal
