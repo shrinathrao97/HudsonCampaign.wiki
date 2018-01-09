@@ -11,6 +11,7 @@
 * **Race**: Human, Male
 * **Associations**: Peregrine Crew
 * **Eyes**: Brown
+* **Combat Style**: Handaxe and Shield; Low Accuracy, High Effectiveness.
 
 ### Noteworthy Items
 * Obelisk of the Narial Mansion
@@ -30,4 +31,4 @@
 ### Skills
 * Languages: Common, Elvish.
 * Proficiencies: Navigator's Tools, Vehicles (Water).
-* Fighting Style: Up close and missing.
+* Fighting Style: Protection
