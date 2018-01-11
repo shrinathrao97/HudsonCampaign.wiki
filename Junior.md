@@ -1,5 +1,5 @@
 ***
-# Junior: The Stupid Bird
+# Junior: The Stupid Pigeon
 ***
 
 ### Info
