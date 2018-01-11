@@ -5,6 +5,12 @@
 # You have been warned.
 .
 
+
+Add Junior Location.
+Dopple blood may be due to contact.
+Investigator totally gonna investigate the king.
+
+
 <details>
 <summary> Campaigns </summary>
 
