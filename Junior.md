@@ -4,7 +4,7 @@
 
 ### Info
 * **Status**: Dead
-* **Race**: Pidgeon
+* **Race**: Pigeon
 * **Played By**: Hudson
 * **Associations**: Peregrine Crew
 
