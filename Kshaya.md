@@ -35,5 +35,5 @@ At the age of 15 Kshaya finished his painful and ruthless training in diplomacy 
 
 While Kshaya has found a new family in the Peregrine crew after the events that transpired after Season 1, he has not forgotten the memory of Jayce and hopes to still find him with the help of his new found family once current matters are settled. Since Jayce's speciality was contact and finding people, his hopes of Jayce's mortal existence are waning, but Kshaya still hopes to find a letter from John mysteriously in his pack one day.
 
-### Look (Requires Editing by Shri)
+### Look
 Wears a black cloak with the symbol of a black mamba on its back.  This snake symbol is a weaved black symbol, so it's only visible to perceptive, and is basically invisible in the dark.  Has tan eyes, skin that is clay colored and doesn’t reflect light.  Skin that, despite being an Earth Genasi, is not reflective like some Earth Genasi are.  Moderately muscular figure, just enough where it’s not impossible for him to wield heavier weapons and wear heavier armors.  Black hair in the style of “Anakin Skywalker from the third movie.”  
