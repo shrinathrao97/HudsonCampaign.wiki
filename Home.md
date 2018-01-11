@@ -13,12 +13,15 @@ Please do not put character sensitive information in this wiki as it is public t
 
 ### What is this repository?
 This repo is our way of versioning all of our character data and utilities (dice roller apps etc..). Each folder will contain data for each individual player whatever it may be. This repo is meant to be backed up every session so that all information will be kept in an organized manner!
-<br/>
-<br/>
-<br/>
-<br/>
+
  _Kshaya (shrinathrao97)_<br/>
  _Eaglor (AddisonDobias)_<br/>
  _DM (HudsonBielstein)_<br/>
 
+### To-Do
+#### Page is a Stub
+* [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
+* [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
 
+#### Add Portraits
+* [Tushar Doomcroaker](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tushar-Doomcroaker)
