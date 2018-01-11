@@ -23,8 +23,9 @@
 
   * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
   * [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
+    * [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
   * [Grey Worm](https://github.com/shrinathrao97/HudsonCampaign/wiki/Grey-Worm)
-  * [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
+
 </details>
 &nbsp;
 
