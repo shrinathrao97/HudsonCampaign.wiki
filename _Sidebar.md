@@ -205,3 +205,14 @@
   * Health
 
 </details>
+
+
+
+
+<!-- OTHER-->
+<details>
+<summary> Other </summary>
+
+  * [Quotes!](https://github.com/shrinathrao97/HudsonCampaign/wiki/Quotes!)
+
+</details>
