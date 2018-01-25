@@ -14,3 +14,6 @@
    * Addison on wearing a cloak:
      * _"I almost just took my pants off"_
 
+   * Addison on REALLY tired:
+     * _"I thought I rolled a natural infinity just now!"_
+
