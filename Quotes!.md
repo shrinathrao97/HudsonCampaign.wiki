@@ -7,3 +7,10 @@
 * ### S4
    * Shri asking Hudson about the description of dungeon mates: 
      * _"Well fuck me sideways, but is there any purple blood on the guy's shirt?"_
+
+   * Addison on seeing Shri in a cloak:
+     * _"You look a lot smaller"_
+   
+   * Addison on wearing a cloak:
+     * _"I almost just took my pants off"_
+
