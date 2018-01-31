@@ -6,16 +6,9 @@
 .
 
 
-Add Junior Location.
 Dopple blood may be due to contact.
 Investigator totally gonna investigate the king.
 
-- Lonnie Jerrial
-  - Wife
-- Raphael Irene
-  - Friend
-- Chet Harris
-  - Owner
 - Oscar Jerrial
   - Dead noble, working to assure connections with the south continent.
 
