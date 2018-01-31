@@ -17,9 +17,10 @@
 
 ### Weaponry and Smithing
 Kshaya takes a particular liking to poisons, blades. His current set of main weapons are:
-* Vajra: A Thundering +1 Scimitar
-* Mezurashi: An Unusual Shortsword the Nebulan used
+* Vajra: A Thundering +1 Scimitar.
+* Mezurashi: An Unusual Shortsword the Nebulan used.
 * Nimisha: A set of teleporting rings connected to a fancy dagger dropped by Olia's guard.
+* Shortsword of Memory Stealing: A black one-sided blade with a silver edge and a small flame painted on one side.  Gives the user a vision of one of the target's memories on critical hit and kill.
 
 Kshaya also is a beginner smith. He keeps a smithing notebook with things he has seen and things he designed/would like to design. The notebook is located [here](https://github.com/shrinathrao97/HudsonCampaign/blob/master/Kshaya/Kshaya_Smiths_Notebook.md).
 
