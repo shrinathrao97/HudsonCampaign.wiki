@@ -19,3 +19,5 @@
 
    * Shrinath on addressing the Order member who asked about The Crew's past:
      * _"Honey, we're the Fang, we deal in the future. We don't care about the current or the past, you'd do well to remember that."_
+
+   * Nah man, I deep throat too, it’s whatever.
