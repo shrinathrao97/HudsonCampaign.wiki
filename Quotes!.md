@@ -21,4 +21,4 @@
      * _"Honey, we're the Fang, we don't care about the current or the past, we deal in the future. You'd do well to remember that "_
 
    * Shrinath on Hudson with a lollipop
-     *"Nah man, I deep throat too, it’s whatever."
+     * _"Nah man, I deep throat too, it’s whatever."_
