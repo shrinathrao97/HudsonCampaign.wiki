@@ -1,3 +1,3 @@
 ---
-### Ansol: The Blacksmith
+# Ansol: The Blacksmith
 ---
