@@ -1,8 +1,6 @@
-***
-
+---
 # Quotes: A collection of the best moments!
-
-***
+---
 
 * ### S4
    * Shri asking Hudson about the description of dungeon mates: 
