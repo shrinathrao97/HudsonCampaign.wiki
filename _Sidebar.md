@@ -105,6 +105,7 @@
   * Olia Forsworth
   * The Dopples
   * Nadile Canadiao
+  * Callsign "Icarus"
 
 </details>
 &nbsp;
@@ -115,12 +116,17 @@
 <details>
 <summary> Characters To Be </summary>
 
-  * Alexis Gran
+  * Alexis Gran, higher member of the Fighter's Guild.
   * Serelas Ilirya
-  * Kirshinel Garelt
+  * Kishinel Garelt, Prince of Thrash.
   * Jace
-  * Dahalis
-  * Scott and Bar, The Castle Guards
+  * Dahalis, Urthan's celestial steed.
+  * Scott and Bar, The Castle Guards.
+  * Thrashan Investigator, human female has her eyes on the crew.
+  * Oscar Jerrial, Foreign human noble murdered in the Capital of Thrash.
+  * Lonnie Jerrial, human noble and wife of the deceased Oscar Jerrial.
+  * Chet Harris, owner of the Sleeping Jackal Inn in the Capital of Thrash.
+  * Raphael Irene, Jerrial family's human body guard.
 
 </details>
 &nbsp;

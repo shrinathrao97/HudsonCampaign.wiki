@@ -6,9 +6,11 @@
 .
 
 
-Add Junior Location.
 Dopple blood may be due to contact.
 Investigator totally gonna investigate the king.
+
+- Oscar Jerrial
+  - Dead noble, working to assure connections with the south continent.
 
 
 <details>
