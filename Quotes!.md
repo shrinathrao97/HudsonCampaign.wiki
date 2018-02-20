@@ -22,3 +22,7 @@
 
    * Shrinath on Hudson with a lollipop
      * _"Nah man, I deep throat too, it’s whatever."_
+
+   * Shri and Addison on the Unimportant Monastery.
+     * _"...Are we HIGH right now?"_ - Kshaya
+     * _"Nah we're in da magic."_ - Eaglor
