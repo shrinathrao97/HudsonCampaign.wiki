@@ -221,5 +221,6 @@
 <summary> Other </summary>
 
   * [Quotes!](https://github.com/shrinathrao97/HudsonCampaign/wiki/Quotes!)
+  * [Script Moments](https://github.com/shrinathrao97/HudsonCampaign/wiki/Script-Moments)
 
 </details>
