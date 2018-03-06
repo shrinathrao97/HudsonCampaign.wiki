@@ -26,3 +26,5 @@
    * Shri and Addison on the Unimportant Monastery.
      * _"...Are we HIGH right now?"_ - Kshaya
      * _"Nah we're in da magic."_ - Eaglor
+   * Shri on a serious moment when the word inquisition is used
+     * "NOBODY EXPECTS THE SANISH"
