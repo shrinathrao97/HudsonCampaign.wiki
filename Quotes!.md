@@ -16,6 +16,13 @@
      * _"I thought I rolled a natural infinity just now!"_
 
    * Shrinath on addressing the Order member who asked about The Crew's past:
-     * _"Honey, we're the Fang, we deal in the future. We don't care about the current or the past, you'd do well to remember that."_
+     * _"Honey, we're the Fang, we don't care about the current or the past, we deal in the future. You'd do well to remember that "_
 
-   * Nah man, I deep throat too, it’s whatever.
+   * Shrinath on Hudson with a lollipop
+     * _"Nah man, I deep throat too, it’s whatever."_
+
+   * Shri and Addison on the Unimportant Monastery.
+     * _"...Are we HIGH right now?"_ - Kshaya
+     * _"Nah we're in da magic."_ - Eaglor
+   * Shri on a serious moment when the word inquisition is used
+     * "NOBODY EXPECTS THE SANISH"

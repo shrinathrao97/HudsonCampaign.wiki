@@ -41,6 +41,7 @@
   * [Tharish Garelt](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tharish-Garelt)
   * [Volune Variband](https://github.com/shrinathrao97/HudsonCampaign/wiki/Volune-Variband)
   * [Derenal](https://github.com/shrinathrao97/HudsonCampaign/wiki/Derenal)
+  * [Ansol](https://github.com/shrinathrao97/HudsonCampaign/wiki/Ansol)
 
 <details>
 <summary> Peregrine Crew NPCs </summary>
@@ -220,5 +221,6 @@
 <summary> Other </summary>
 
   * [Quotes!](https://github.com/shrinathrao97/HudsonCampaign/wiki/Quotes!)
+  * [Script Moments](https://github.com/shrinathrao97/HudsonCampaign/wiki/Script-Moments)
 
 </details>
