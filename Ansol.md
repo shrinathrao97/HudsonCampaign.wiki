@@ -9,7 +9,7 @@
 * **Associations**: Thresh, Capital City
 
 ### Summary
-Add me
+We met Ansol while 
 
 ### Notable Traits/Abilities
 Add me
