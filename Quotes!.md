@@ -32,5 +32,5 @@
      * _"Shhhhhh stealthy boy, I'm going to rip my enemies apart"_
 
    * Hudson on Addison taming a raptor
-     *_"To be clear, this is a relationship. Relationships take more than one roll"_
+     * _"To be clear, this is a relationship. Relationships take more than one roll"_
 
