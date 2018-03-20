@@ -24,7 +24,13 @@
    * Shri and Addison on the Unimportant Monastery.
      * _"...Are we HIGH right now?"_ - Kshaya
      * _"Nah we're in da magic."_ - Eaglor
+
    * Shri on a serious moment when the word inquisition is used
-     * "NOBODY EXPECTS THE SANISH"
-   * Addison adressing Shri on calming a raptor and attempting to make it a pet
-     * "Shhhhhh stealthy boy, I'm going to rip my enemies apart"
+     * _"NOBODY EXPECTS THE SANISH"_
+
+   * Addison addressing Shri on calming a raptor and attempting to make it a pet
+     * _"Shhhhhh stealthy boy, I'm going to rip my enemies apart"_
+
+   * Hudson on Addison taming a raptor
+     *_"To be clear, this is a relationship. Relationships take more than one roll"_
+
