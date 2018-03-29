@@ -1,7 +1,7 @@
 
-***
+---
 # Sangene: The Forgotten Bear
-***
+---
 
 ### Info
 * **Status**: Alive
