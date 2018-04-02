@@ -1,3 +1,3 @@
-An organization that prides them selves in experiencing peoples full potential. This organization holds Jade, Icarus, and Master U in their ranks. They are all wearing masks that depict an animal that fit their skills well. 
+The main location of The Unimportant's, an organization that prides them selves in experiencing peoples full potential. This organization holds **Jade**, **Icarus**, and **Master U** in their ranks. They are all wearing masks that depict an animal that fit their skills well. 
 
 * Main Hall: This hall holds the initiation chamber where Kshaya and I (hopefully Bonepart) went through our trials to become members. It is in this building where the vaults in the basement had an obelisk go all wacky and released the beast lands into the basement. 
