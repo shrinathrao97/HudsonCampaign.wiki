@@ -9,12 +9,11 @@
 * **Associations**: The Unimportant's
 
 ### Summary
-
+The one in the Pelican mask. They removed my magical Sand Spiderness after the beast realms issue in the **Main Hall**.   
 
 ### Notable Traits/Abilities
-* 
+* Dispel: The ability to remove magical curses and spells. 
   
 
 ### Notable Items
 * 
- 
