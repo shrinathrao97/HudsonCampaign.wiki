@@ -1,4 +1,4 @@
-###Season 1 Summary:
+### Season 1 Summary:
 I suppose if you're reading this, then we have started to take the time to actually write this into some sort of existence. I sure hope we end up catching up to where we are and making a diary out of this so we can actually tell the world what actually happens in our rather unfortunately eventful lives.
 
 It all started when I, Kshaya hired the Peregrine Crew to hunt for a lost childhood friend- Jayce. Of course, being part of the Fang, I had to take... less than normal "professional leave," but the crew on board the vessel didn't know that. To them I was a high ranking Duke from Warlington in Mythalias. Funny how long that disguise lasted. I made some small talk with the Captain, a Bonaparte Sorentino, and his adopted Arakocran son Eaglor. I think I might have hit it off with Eaglor but I couldn't get too close with anyone yet. After a very artificial night of merrymaking and drinking on the rather happy and innocent ship we went to sleep. Or at least the crew did. 
