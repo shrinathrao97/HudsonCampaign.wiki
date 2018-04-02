@@ -142,7 +142,7 @@
 <summary> The Unnamed Island </summary>
 
   * [The Unnamed Island](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unnamed-Island)
-  * Peregrine Camp
+  * [Peregrine Camp](https://github.com/shrinathrao97/HudsonCampaign/wiki/Peregrine-Camp)
   * Animal Temples
   * The Town in the Mist
   * The Nebulin's Clock Tower
@@ -164,6 +164,7 @@
   * Ryul-Ryal
   * Lon-Lupus
   * Capital City
+  * [The Unimportant Town](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unimportant-Town)
 
 </details>
 
