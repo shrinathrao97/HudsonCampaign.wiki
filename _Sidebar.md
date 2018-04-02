@@ -21,7 +21,7 @@
 <!-- PLAYER CHARACTERS -->
 <details>
 <summary> Player Characters </summary>
-
+***
   * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
   * [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
     * [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
@@ -38,6 +38,8 @@
 <details>
 <summary> Ally NPCs </summary>
 
+***
+
   * [Tushar Doomcroaker](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tushar-Doomcroaker)
   * [Xander](https://github.com/shrinathrao97/HudsonCampaign/wiki/Xander)
   * [Tharish Garelt](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tharish-Garelt)
@@ -45,7 +47,6 @@
   * [Derenal](https://github.com/shrinathrao97/HudsonCampaign/wiki/Derenal)
   * [Ansol](https://github.com/shrinathrao97/HudsonCampaign/wiki/Ansol)
 
-<!-- UNIMPORTANT -->
 <details>
 <summary> The Unimportant </summary>
 
@@ -89,6 +90,8 @@
 <details>
 <summary> Other NPCs </summary>
 
+***
+
   * Urth The Rat
   * Gru The Rat
   * Fharlanghn
@@ -107,6 +110,8 @@
 <details>
 <summary> Broad Topics </summary>
 
+***
+
   * The Void
   * The Border-Ethereal
   * Ethereal
@@ -121,6 +126,8 @@
 <!-- ENEMY NPCs -->
 <details>
 <summary> Enemy NPCs </summary>
+
+***
 
   * Nebulin
   * Olia Forsworth
@@ -138,6 +145,8 @@
 <!-- CHARACTERS TO BE -->
 <details>
 <summary> Characters To Be </summary>
+
+***
 
   * Alexis Gran, higher member of the Fighter's Guild.
   * Serelas Ilirya
@@ -161,6 +170,8 @@
 <!-- LOCATIONS -->
 <details>
 <summary> Locations </summary>
+
+***
 
 <details>
 <summary> The Unnamed Island </summary>
@@ -215,6 +226,9 @@
 
 <!-- SEASON SUMMARIES -->
 <details>
+
+***
+
 <summary> Season Summaries </summary>
 
   * [Season 1](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-1-Summary)
