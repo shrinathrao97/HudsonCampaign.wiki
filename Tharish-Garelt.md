@@ -14,3 +14,4 @@ After the Unnamed Island and Fhoran, the Peregrine crew landed in Thrash where t
 
 At a later time, we met the king in secret and he assigned us 'The Sting.' Essentially he asked us to find and destroy the Obelisks around the world while he took care of things in Thrash. While the missions weren't officially sanctioned, it did give us something to do and some kind of recognition from the royalty of Thrash - think 007.
  
+### History
