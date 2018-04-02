@@ -26,6 +26,8 @@
     * [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
   * [Grey Worm](https://github.com/shrinathrao97/HudsonCampaign/wiki/Grey-Worm)
 
+***
+
 </details>
 &nbsp;
 
@@ -74,7 +76,9 @@
   * [Birdman](https://github.com/shrinathrao97/HudsonCampaign/wiki/Birdman)
 
 </details>
-^
+
+***
+
 </details>
 &nbsp;
 
@@ -91,6 +95,8 @@
   * Alys The Inn Keep
   * Peter the Barmate
 
+***
+
 </details>
 &nbsp;
 
@@ -103,6 +109,8 @@
   * The Void
   * The Border-Ethereal
   * Ethereal
+
+***
 
 </details>
 &nbsp;
@@ -118,6 +126,8 @@
   * The Dopples
   * Nadile Canadiao
   * Callsign "Icarus"
+
+***
 
 </details>
 &nbsp;
@@ -139,6 +149,8 @@
   * Lonnie Jerrial, human noble and wife of the deceased Oscar Jerrial.
   * Chet Harris, owner of the Sleeping Jackal Inn in the Capital of Thrash.
   * Raphael Irene, Jerrial family's human body guard.
+
+***
 
 </details>
 &nbsp;
@@ -192,7 +204,9 @@
 
 
 </details>
-^
+
+***
+
 </details>
 &nbsp;
 
@@ -206,6 +220,8 @@
   * [Season 2](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-2-Summary)
   * [Season 3](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-3-Summary)
   * [Season 4](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-4-Summary)
+
+***
 
 </details>
 &nbsp;
@@ -223,6 +239,8 @@
   * Kshaya Blacksmith
   * Health
 
+***
+
 </details>
 &nbsp;
 
@@ -234,5 +252,7 @@
 
   * [Quotes!](https://github.com/shrinathrao97/HudsonCampaign/wiki/Quotes!)
   * [Script Moments](https://github.com/shrinathrao97/HudsonCampaign/wiki/Script-Moments)
+
+***
 
 </details>
