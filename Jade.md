@@ -6,7 +6,7 @@
 * **Status**: Alive
 * **Race**: Unknown
 * **Played By**: NPC
-* **Associations**: The Unimportant
+* **Associations**: The Unimportants
 * **Mask**: Snake
 
 ### Summary
