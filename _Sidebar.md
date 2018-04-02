@@ -45,10 +45,12 @@
 <!-- UNIMPORTANT -->
 <details>
 <summary> The Unimportant </summary>
-  *[Dratsei](https://github.com/shrinathrao97/HudsonCampaign/wiki/Dratsie)
-  *[Henet](https://github.com/shrinathrao97/HudsonCampaign/wiki/Henet)
-  *[Jade](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jade)
-  *[Master U](https://github.com/shrinathrao97/HudsonCampaign/wiki/Master-U)
+
+  * [Dratsie](https://github.com/shrinathrao97/HudsonCampaign/wiki/Dratsie)
+  * [Henet](https://github.com/shrinathrao97/HudsonCampaign/wiki/Henet)
+  * [Jade](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jade)
+  * [Master U](https://github.com/shrinathrao97/HudsonCampaign/wiki/Master-U)
+
 </details>
 
 <details>
