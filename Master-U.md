@@ -7,10 +7,10 @@
 * **Race**: Unkown
 * **Played By**: NPC
 * **Associations**: The Unimportants
-* **Mask**: Black Widow
+* **Mask**: A Blank Mask (Dragon Preist like)
 
 ### Summary
-The one in the Opera mask. He is the leader of **The Unimportant's** he resides in the **Main Hall**.   
+The one in the Blank mask. He is the leader of **The Unimportant's** he resides in the **Main Hall**.   
 
 ### Notable Traits/Abilities
 * 
