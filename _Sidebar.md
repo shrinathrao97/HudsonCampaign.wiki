@@ -21,7 +21,9 @@
 <!-- PLAYER CHARACTERS -->
 <details>
 <summary> Player Characters </summary>
+
 ***
+
   * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
   * [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
     * [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
