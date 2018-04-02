@@ -1,9 +1,9 @@
 
-***
+---
 
 # Welcome to the Hudson Campaign wiki!
 
-***
+---
 
 Date: March, Day 21st
 
