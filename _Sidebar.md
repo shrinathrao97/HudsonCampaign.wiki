@@ -36,12 +36,20 @@
 <summary> Ally NPCs </summary>
 
   * [Tushar Doomcroaker](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tushar-Doomcroaker)
-  * [Jade](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jade)
   * [Xander](https://github.com/shrinathrao97/HudsonCampaign/wiki/Xander)
   * [Tharish Garelt](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tharish-Garelt)
   * [Volune Variband](https://github.com/shrinathrao97/HudsonCampaign/wiki/Volune-Variband)
   * [Derenal](https://github.com/shrinathrao97/HudsonCampaign/wiki/Derenal)
   * [Ansol](https://github.com/shrinathrao97/HudsonCampaign/wiki/Ansol)
+
+<!-- UNIMPORTANT -->
+<details>
+<summary> The Unimportant </summary>
+  * [Dratsie](https://github.com/shrinathrao97/HudsonCampaign/wiki/Dratsie)
+  * [Henet](https://github.com/shrinathrao97/HudsonCampaign/wiki/Henet)
+  * [Jade](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jade)
+  * [Master U](https://github.com/shrinathrao97/HudsonCampaign/wiki/Master-U)
+</details>
 
 <details>
 <summary> Peregrine Crew NPCs </summary>
