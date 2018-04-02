@@ -6,7 +6,7 @@
 * **Status**: Alive 
 * **Race**: Unkown
 * **Played By**: NPC
-* **Associations**: The Unimportant's
+* **Associations**: The Unimportants
 * **Mask**: Pelican
 
 ### Summary
