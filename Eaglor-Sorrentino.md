@@ -13,6 +13,7 @@
 * **Height**: 6'0''
 * **Feathers**: White
 * **Primary Weapon**: Decanter of Endless Water
+* **Mask**: Spark
 
 ### Summary
 Is a bird.
