@@ -1,6 +1,6 @@
-***
+---
 # Tushar Doomcroaker: Leader of the Birds
-***
+---
 
 ### Info
 * **Status**: Dead 

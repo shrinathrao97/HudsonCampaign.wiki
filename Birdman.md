@@ -1,6 +1,6 @@
-***
+---
 # Birdman: The Incidental Survivor
-***
+---
 
 <img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Birdman.jpg" align="right" width="270" height="386" />
 
