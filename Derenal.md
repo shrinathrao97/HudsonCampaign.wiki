@@ -4,7 +4,7 @@
 
 ### Info
 * **Status**: Alive
-* **Race**: Human(Unsure)
+* **Race**: Human?
 * **Played By**: NPC
 * **Associations**: Thrash
 
