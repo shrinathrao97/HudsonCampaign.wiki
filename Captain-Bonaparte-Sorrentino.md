@@ -1,6 +1,6 @@
 
 ***
-# Bonaparte Sorrentino: The Captain
+# Bonatart Sorrentino: The Captain
 ***
 
 <img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Bonaparte.png" align="right" width="315" height="528" />
