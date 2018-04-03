@@ -1,3 +1,4 @@
+***
 <!-- Please follow this convention when adding new topics to the side bar (ignore comment tag): -->
 
 <!-- TITLE                                   -->
@@ -21,10 +22,14 @@
 <details>
 <summary> Player Characters </summary>
 
+***
+
   * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
   * [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
     * [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
   * [Grey Worm](https://github.com/shrinathrao97/HudsonCampaign/wiki/Grey-Worm)
+
+***
 
 </details>
 &nbsp;
@@ -35,13 +40,25 @@
 <details>
 <summary> Ally NPCs </summary>
 
+***
+
   * [Tushar Doomcroaker](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tushar-Doomcroaker)
-  * [Jade](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jade)
   * [Xander](https://github.com/shrinathrao97/HudsonCampaign/wiki/Xander)
   * [Tharish Garelt](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tharish-Garelt)
   * [Volune Variband](https://github.com/shrinathrao97/HudsonCampaign/wiki/Volune-Variband)
   * [Derenal](https://github.com/shrinathrao97/HudsonCampaign/wiki/Derenal)
   * [Ansol](https://github.com/shrinathrao97/HudsonCampaign/wiki/Ansol)
+
+<details>
+<summary> The Unimportant </summary>
+
+  * [Dratsie](https://github.com/shrinathrao97/HudsonCampaign/wiki/Dratsie)
+  * [Henet](https://github.com/shrinathrao97/HudsonCampaign/wiki/Henet)
+  * [Jade](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jade)
+  * [Master U](https://github.com/shrinathrao97/HudsonCampaign/wiki/Master-U)
+  * [Unknown](https://github.com/shrinathrao97/HudsonCampaign/wiki/Unknown)
+
+</details>
 
 <details>
 <summary> Peregrine Crew NPCs </summary>
@@ -63,7 +80,9 @@
   * [Birdman](https://github.com/shrinathrao97/HudsonCampaign/wiki/Birdman)
 
 </details>
-^
+
+***
+
 </details>
 &nbsp;
 
@@ -73,12 +92,16 @@
 <details>
 <summary> Other NPCs </summary>
 
+***
+
   * Urth The Rat
   * Gru The Rat
   * Fharlanghn
   * [Riardan Nailo](https://github.com/shrinathrao97/HudsonCampaign/wiki/Riardan-Nailo)
   * Alys The Inn Keep
   * Peter the Barmate
+
+***
 
 </details>
 &nbsp;
@@ -89,9 +112,13 @@
 <details>
 <summary> Broad Topics </summary>
 
+***
+
   * The Void
   * The Border-Ethereal
   * Ethereal
+
+***
 
 </details>
 &nbsp;
@@ -102,11 +129,15 @@
 <details>
 <summary> Enemy NPCs </summary>
 
+***
+
   * Nebulin
   * Olia Forsworth
   * The Dopples
   * Nadile Canadiao
   * Callsign "Icarus"
+
+***
 
 </details>
 &nbsp;
@@ -116,6 +147,8 @@
 <!-- CHARACTERS TO BE -->
 <details>
 <summary> Characters To Be </summary>
+
+***
 
   * Alexis Gran, higher member of the Fighter's Guild.
   * Serelas Ilirya
@@ -129,6 +162,8 @@
   * Chet Harris, owner of the Sleeping Jackal Inn in the Capital of Thrash.
   * Raphael Irene, Jerrial family's human body guard.
 
+***
+
 </details>
 &nbsp;
 
@@ -138,11 +173,13 @@
 <details>
 <summary> Locations </summary>
 
+***
+
 <details>
 <summary> The Unnamed Island </summary>
 
   * [The Unnamed Island](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unnamed-Island)
-  * Peregrine Camp
+  * [Peregrine Camp](https://github.com/shrinathrao97/HudsonCampaign/wiki/Peregrine-Camp)
   * Animal Temples
   * The Town in the Mist
   * The Nebulin's Clock Tower
@@ -164,6 +201,7 @@
   * Ryul-Ryal
   * Lon-Lupus
   * Capital City
+  * [The Unimportant Town](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Unimportant-Town)
 
 </details>
 
@@ -180,7 +218,9 @@
 
 
 </details>
-^
+
+***
+
 </details>
 &nbsp;
 
@@ -188,12 +228,17 @@
 
 <!-- SEASON SUMMARIES -->
 <details>
+
+***
+
 <summary> Season Summaries </summary>
 
   * [Season 1](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-1-Summary)
   * [Season 2](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-2-Summary)
   * [Season 3](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-3-Summary)
   * [Season 4](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-4-Summary)
+
+***
 
 </details>
 &nbsp;
@@ -211,6 +256,8 @@
   * Kshaya Blacksmith
   * Health
 
+***
+
 </details>
 &nbsp;
 
@@ -223,4 +270,8 @@
   * [Quotes!](https://github.com/shrinathrao97/HudsonCampaign/wiki/Quotes!)
   * [Script Moments](https://github.com/shrinathrao97/HudsonCampaign/wiki/Script-Moments)
 
+***
+
 </details>
+
+***

@@ -1,6 +1,6 @@
 
 ---
-# Eaglor Sorrentino: The Bird Brain
+# Eaglor Sorrentino: Was A Spider Now A Bird
 ---
 
 <img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Season%202%20Eaglor.jpg" align="right" width="282" height="205" />
@@ -13,6 +13,7 @@
 * **Height**: 6'0''
 * **Feathers**: White
 * **Primary Weapon**: Decanter of Endless Water
+* **Mask**: Spark
 
 ### Summary
 Is a bird.

@@ -14,6 +14,7 @@
 * **Eyes**: Tan
 * **Skin**: Matte Clay
 * **Hair**: Black, Anakin-Cut
+* **Mask**: Black Mamba
 
 ### Weaponry and Smithing
 Kshaya takes a particular liking to poisons, blades. His current set of main weapons are:

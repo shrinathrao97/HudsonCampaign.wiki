@@ -5,7 +5,7 @@
 
 ---
 
-Date: March, Day 21st
+**In Game Date**: March, Day 22nd
 
 ### What is this wiki?
 This wiki contains information the entire party knows, and is written by the players before it is curated by the DM for simple errors. The information presented represents events and happenings from the player's angle.
