@@ -24,9 +24,12 @@
 
 ***
 
-  * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
+
   * [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
     * [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
+  * [Kshaya](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kshaya)
+
+Guests:
   * [Grey Worm](https://github.com/shrinathrao97/HudsonCampaign/wiki/Grey-Worm)
 
 ***
@@ -42,19 +45,21 @@
 
 ***
 
-  * [Tushar Doomcroaker](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tushar-Doomcroaker)
-  * [Xander](https://github.com/shrinathrao97/HudsonCampaign/wiki/Xander)
-  * [Tharish Garelt](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tharish-Garelt)
-  * [Volune Variband](https://github.com/shrinathrao97/HudsonCampaign/wiki/Volune-Variband)
-  * [Derenal](https://github.com/shrinathrao97/HudsonCampaign/wiki/Derenal)
   * [Ansol](https://github.com/shrinathrao97/HudsonCampaign/wiki/Ansol)
+  * [Derenal](https://github.com/shrinathrao97/HudsonCampaign/wiki/Derenal)
+  * [Tharish Garelt](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tharish-Garelt)
+  * [Tushar Doomcroaker](https://github.com/shrinathrao97/HudsonCampaign/wiki/Tushar-Doomcroaker)
+  * [Volune Variband](https://github.com/shrinathrao97/HudsonCampaign/wiki/Volune-Variband)
+  * [Xander](https://github.com/shrinathrao97/HudsonCampaign/wiki/Xander)
 
 <details>
 <summary> The Unimportant </summary>
 
   * [Dratsie](https://github.com/shrinathrao97/HudsonCampaign/wiki/Dratsie)
   * [Henet](https://github.com/shrinathrao97/HudsonCampaign/wiki/Henet)
+  * Icarus
   * [Jade](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jade)
+  * [Pan](https://github.com/shrinathrao97/HudsonCampaign/wiki/Pan)
   * [Master U](https://github.com/shrinathrao97/HudsonCampaign/wiki/Master-U)
   * [Unknown](https://github.com/shrinathrao97/HudsonCampaign/wiki/Unknown)
 
@@ -64,20 +69,20 @@
 <summary> Peregrine Crew NPCs </summary>
 
   * [Bonaparte Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Captain-Bonaparte-Sorrentino)
-  * [Jonathan](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jonathan)
-  * [Sangene](https://github.com/shrinathrao97/HudsonCampaign/wiki/Sangene)
   * [Dave](https://github.com/shrinathrao97/HudsonCampaign/wiki/Dave)
+  * [Jonathan](https://github.com/shrinathrao97/HudsonCampaign/wiki/Jonathan)
   * [Kalen](https://github.com/shrinathrao97/HudsonCampaign/wiki/Kalen)
+  * [Sangene](https://github.com/shrinathrao97/HudsonCampaign/wiki/Sangene)
 
 </details>
 
 <details>
 <summary> Island Family </summary>
   
-  * [Wilson Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Wilson-Grou)
-  * [Urthan Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Urthan-Grou)
-  * [Joanna Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Joanna-Grou)
   * [Birdman](https://github.com/shrinathrao97/HudsonCampaign/wiki/Birdman)
+  * [Joanna (Jo) Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Joanna-Grou)
+  * [Urthan Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Urthan-Grou)
+  * [Wilson (Tss Tk'tk'tk) Grou](https://github.com/shrinathrao97/HudsonCampaign/wiki/Wilson-Grou)
 
 </details>
 
@@ -94,12 +99,12 @@
 
 ***
 
-  * Urth The Rat
-  * Gru The Rat
-  * Fharlanghn
-  * [Riardan Nailo](https://github.com/shrinathrao97/HudsonCampaign/wiki/Riardan-Nailo)
   * Alys The Inn Keep
+  * Fharlanghn
+  * Gru The Rat
+  * Urth The Rat
   * Peter the Barmate
+  * [Riardan Nailo](https://github.com/shrinathrao97/HudsonCampaign/wiki/Riardan-Nailo)
 
 ***
 
@@ -134,8 +139,7 @@
   * Nebulin
   * Olia Forsworth
   * The Dopples
-  * Nadile Canadiao
-  * Callsign "Icarus"
+  * Nadile Canadiel
 
 ***
 
@@ -151,16 +155,16 @@
 ***
 
   * Alexis Gran, higher member of the Fighter's Guild.
-  * Serelas Ilirya
-  * Kishinel Garelt, Prince of Thrash.
-  * Jace
-  * Dahalis, Urthan's celestial steed.
-  * Scott and Bar, The Castle Guards.
-  * Thrashan Investigator, human female has her eyes on the crew.
-  * Oscar Jerrial, Foreign human noble murdered in the Capital of Thrash.
-  * Lonnie Jerrial, human noble and wife of the deceased Oscar Jerrial.
   * Chet Harris, owner of the Sleeping Jackal Inn in the Capital of Thrash.
+  * Dahalis, Urthan's celestial steed.
+  * Jace
+  * Kishinel Garelt, Prince of Thrash.
+  * Lonnie Jerrial, human noble and wife of the deceased Oscar Jerrial.
+  * Oscar Jerrial, Foreign human noble murdered in the Capital of Thrash.
   * Raphael Irene, Jerrial family's human body guard.
+  * Scott and Bar, The Castle Guards.
+  * Serelas Ilirya
+  * Thrashan Investigator, human female has her eyes on the crew.
 
 ***
 
