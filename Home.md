@@ -23,7 +23,6 @@ This repo is our way of versioning all of our character data and utilities (dice
 
 ### To-Do
 #### Page is a Stub
-* [Eaglor Sorrentino](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
 * [Junior](https://github.com/shrinathrao97/HudsonCampaign/wiki/Junior)
 
 #### Add Portraits
