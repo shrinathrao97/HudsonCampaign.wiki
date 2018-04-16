@@ -1,6 +1,5 @@
-![](https://goo.gl/images/yzZoiZ)***
+![](https://goo.gl/images/yzZoiZ)
 # Raptyrion
-***
 
 ### Info
 * **Status**: Good Health
