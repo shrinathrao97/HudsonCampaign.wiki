@@ -273,7 +273,7 @@ Guests:
 
   * [Quotes!](https://github.com/shrinathrao97/HudsonCampaign/wiki/Quotes!)
   * [Script Moments](https://github.com/shrinathrao97/HudsonCampaign/wiki/Script-Moments)
-
+  * [Obelisk Locations](https://github.com/shrinathrao97/HudsonCampaign/wiki/Obelisk-Locations)
 ***
 
 </details>
