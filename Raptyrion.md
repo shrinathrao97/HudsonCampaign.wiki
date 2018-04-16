@@ -11,4 +11,4 @@
 * **Current Location**: Traveling with Kin, [Eaglor](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
 
 ### Summary
-He is a pet raptor that Eaglor while the Beastlands Filtered through in the basement of the main room of the Unimportant Village through the obelisk.  
+He is a pet raptor that Eaglor charmed during the Beastlands Issue when it filtered through the obelisk in the basement of the main room of the Unimportant Village.  
