@@ -121,7 +121,7 @@ Guests:
 
   * The Void
   * [The Border-Ethereal](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Border-Ethereal)
-  * Ethereal
+  * [Ethereal](https://github.com/shrinathrao97/HudsonCampaign/wiki/The-Ethereal)
 
 ***
 
