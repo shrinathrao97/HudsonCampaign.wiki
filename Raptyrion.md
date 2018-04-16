@@ -1,4 +1,4 @@
-# Raptyrion
+# Raptyrion: Deceptive Lizard
 
 ### Info
 * **Status**: Good Health
