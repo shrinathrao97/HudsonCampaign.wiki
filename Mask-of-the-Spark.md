@@ -1,7 +1,7 @@
 # Spark Mask
 
 ## Description:
-Requires atonement. It looks like a the mystical creature the Spark. 
+Requires atonement. It looks like the mystical creature the Spark. 
 
 ***
 
