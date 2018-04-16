@@ -12,3 +12,6 @@
 
 ### Summary
 He is a pet raptor that Eaglor charmed during the Beastlands Issue when it filtered through the obelisk in the basement of the main room of the Unimportant Village.  
+
+### Personality 
+He is pretty cautious and shifty but mostly loyal. 
