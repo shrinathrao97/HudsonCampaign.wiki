@@ -7,6 +7,7 @@
 * **Associations**: Peregrine Crew
 * **Met At**: Beastlands Obelisk Explosion 
 * **Current Location**: Traveling with Kin, [Eaglor](https://github.com/shrinathrao97/HudsonCampaign/wiki/Eaglor-Sorrentino)
+
 ![](https://orig00.deviantart.net/ac19/f/2015/239/a/e/golden_raptor_by_hibbary-d97ek82.jpg)
 
 ### Summary
