@@ -1,5 +1,5 @@
 ***
-# The Border-Ethereal
+# The Ethereal
 ***
 
 ### Synopsis
