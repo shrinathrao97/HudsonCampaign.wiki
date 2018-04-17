@@ -1,7 +1,6 @@
-
-***
+---
 # Grey-Worm: The Octopus
-***
+---
 
 ### Status
 * **Health**: Alive

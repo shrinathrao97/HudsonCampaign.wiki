@@ -3,8 +3,7 @@
 ## Description:
 Requires atonement. It looks like the mystical creature the Spark. 
 
-***
-
+---
 ## Abilities:
 While wearing it can be used as an arcane focus. You gain the cantrip Shocking Grasp. This can be used without any components.
 
@@ -19,5 +18,4 @@ While Semi Shifted you have
 * Resistant to lightning damage.
 * Flying Hover Speed of 5 ft at minimum. 
 * Shocking grasp deals extra damage equal to your current creature count. 
-
-***
+---

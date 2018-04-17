@@ -1,6 +1,6 @@
-***
+---
 # Unknown: Researcher / Planner  
-***
+---
 
 ### Info
 * **Status**: Alive 

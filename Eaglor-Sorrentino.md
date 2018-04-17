@@ -29,4 +29,4 @@ Wielder of the &#967;-Blade.
 <img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Season%203%20Eaglor.jpg" align="left" />
 
 ### Background
-Was an egg, now is bird. May or may not have brain. On a serious note, Eaglor was orphaned on an island of Arakoacran after raiders razed the village to the ground. The only thing he was left with being a strange hat that he puts on every time we're in danger. Bonaparte, the captain of the Peregrine Crew adopted him as a fledgling and raised him a great sailor. For Eaglor, when it comes to nature, the seas, and supporting his friends he's amazing. 
+Was an egg, now is bird. May or may not have brain. On a serious note, Eaglor was orphaned on an island of Arakoacran after raiders razed the village to the ground. The only thing he was left with was a strange hat that he puts on every time we're in danger. Bonaparte, the captain of the Peregrine Crew adopted him from a fledgling toa great sailor. For Eaglor, when it comes to nature, the seas, and supporting his friends he's a trustworthy pillar. 
