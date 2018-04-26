@@ -14,7 +14,7 @@
 ### Weaponry and Skills
 * ???
 
-### Moment
+### Moments
 * Bul’Dor Tower, B1: 
   * ... Icharo turns away from the cage, locking eyes with Cateline and Tab.  As if in revolt against her unphasable emotionless face is a stream of tears streaking down the side of her face as you see a brief glow of some sort leave her already phantasmal white eyes.  
   * As Cateline begins to ask where Icharo has been, Icharo, in response, puts a finger up to her tear-soaked lips, pointing at the ceiling, which is wood and has a noticeable creaking to it; someone is moving around upstairs.  
