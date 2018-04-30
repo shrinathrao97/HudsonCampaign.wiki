@@ -10,7 +10,7 @@
 * **Mask**: None (Satyr)
 
 ### Summary
-The Satyr that handles the base creating the masks and teaches for training.   
+The Satyr that handles the base creation of the masks and teaches new students.   
 
 
 ### Notable Traits/Abilities
