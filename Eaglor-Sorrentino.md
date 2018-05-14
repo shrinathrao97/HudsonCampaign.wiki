@@ -1,6 +1,6 @@
 
 ---
-# Eaglor Sorrentino: Speaks to bloody Raptors. Why...
+# Eaglor Sorrentino: Starring in Jurassic World 2 this summer
 ---
 
 <img src="https://github.com/shrinathrao97/HudsonCampaign/blob/master/Storage/Photos/Season%202%20Eaglor.jpg" align="right" width="282" height="205" />
