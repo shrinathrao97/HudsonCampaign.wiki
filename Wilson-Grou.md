@@ -70,14 +70,14 @@ This is my final entry..."
 # Behind the Screen
 
 **Stats**
-HP 77
-PRO +3
-STR 14
-DEX 18
-CON 15
-INT 6
-WIS 8
-CHA 7
+* HP 77
+* PRO +3
+* STR 14
+* DEX 18
+* CON 15
+* INT 6
+* WIS 8
+* CHA 7
 
 **Proficiency**
 * Dex Save
