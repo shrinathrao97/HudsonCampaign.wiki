@@ -45,7 +45,7 @@ He would have to ask permission.
 
 Speaking with Kshaya, the conversation went south.  If they could not talk it out, then he would just have to shorten the list of options.  Kshaya was worst enemy in the end.
 
-### XXXXXXXXX
+### ?????????
 The other "favorite" to make it to The End of Material.
 
 ### Thomas "Love"
