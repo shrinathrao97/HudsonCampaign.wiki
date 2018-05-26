@@ -6,8 +6,8 @@
 
 ## Info
 * **Status**: Alive
-* **Race**: Human, Male
-* **Class**: Paladin
+* **Race**: Half-Elf, Male
+* **Class**: Barbarian/Paladin
 * **Played By**: NPC
 * **Associations**: Island Family, the Church of Knowledge, Fighter's Guild
 
@@ -68,8 +68,6 @@ While he tends to put on a face for the crowd no matter what he's doing, and nev
 
 
 # Behind the Screen
-**Class**
-Barbarian/Paladin
 
 **Stats**
 * HP 70
