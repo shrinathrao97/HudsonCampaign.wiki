@@ -20,7 +20,8 @@
 * Awoke with U, making U innately trust him.
 * Has told no one that he has this ability, but he can see through the eyes of any Forged within 500ft of him, and can see through any of the masks he makes.
 * Creates the current Masks for the clan.
-* Discovered he and most of the clan's origin, a void dragon named Xaion.  After some time in thought, he realized that it would be best not to reveal this information to his friends and clans members as he found a new goal.
+* Discovered he and most of the clan's origin, a void dragon named Xaion.  After some time in thought, he realized that it would be best not to reveal this information to his friends and clans members, as not long after he had discovered their origins, he was able to find ways to exploit their new forms.  To reveal the origin of the Forged was to invite others to gain levels of control over them, a great and permeating fear across the Forged amongst them.  He would go on to research and learn all these exploits to better prevent them, but would tell no one of his discoveries.  
+* He would eventually use these exploits to control the clan when he was close to his goal, but he had full intention to recreate all the clan members, so some control now would be forgiven for they would not remember.
 * While unhappy with existing as a construct at the whim of some other being, he realized and accepted that the path to his freedom from that life for him and his friends was only to come at the success of Xulvrathox, whose plan of reinvention was their only way back to humanity.  Only through ending the world as it was, could he return to how he wanted to be, perhaps even improved.
 
 ### Notable Traits/Abilities
