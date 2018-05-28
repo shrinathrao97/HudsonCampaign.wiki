@@ -28,7 +28,18 @@
 * The Peregrine Crew
   * Captain of the Peregrine Falcon Crew.
 
-### Skills
+# Behind the Screen
+## Stats
+HP 57
+Str 16
+Dex 11
+Con 16
+Int 11
+Wis 12
+Cha 13
+
+## Skills
 * Languages: Common, Elvish.
 * Proficiencies: Navigator's Tools, Vehicles (Water).
+  * Athletics, Perception, Survival.
 * Fighting Style: Protection
