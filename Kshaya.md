@@ -25,6 +25,9 @@ Kshaya takes a particular liking to poisons, blades. His current set of main wea
 
 Kshaya also is a beginner smith. He keeps a smithing notebook with things he has seen and things he designed/would like to design. The notebook is located [here](https://github.com/shrinathrao97/HudsonCampaign/blob/master/Kshaya/Kshaya_Smiths_Notebook.md).
 
+### Other Equipment
+* Bonaparte’s Last Will and Testament, Wax Sealed
+
 ### Summary
 A serious Earth Genasi from Mythalias who is one of the two main characters of the campaign. With a very logical take to most situations, Kshaya is generally a good problem solver who strives to take the diplomatic, peaceful approach to most issues and problems but if there is no other recourse, he is skilled with his blades and subterfuge. From the beginning of the campaign, Kshaya took an interest in learning about his strange powers and in the arts of blacksmithing. However, his true priorities and interests lie with his new family, and he will do anything he can to protect his crew and party- even if it means costing him his life.
 
