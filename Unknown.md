@@ -26,7 +26,9 @@
 
 ### Notable Traits/Abilities
 * Omniscience
-  * Can see through all other Masks of the Unimportant within 500ft.
+  * Can see through all other Masks of the Unimportant within 500 feet.
+* Omni-Imperious
+  * Can take direct control of all Forged Unimportants within 1 mile.
 * Infinite Arms
   * In place of an action, 3 points can be spent per turn to do the following:
     * 2 Cost: Pinning Attack, 2d10 + 1d6 piercing.  Dexterity Saving Throw or take an additional 2d6 piercing damage and become grappled and prone until a successful save.
