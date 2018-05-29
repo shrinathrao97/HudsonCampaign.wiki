@@ -27,13 +27,13 @@ A member of the Peregrine Crew, a son, a friend and a lover of nature. Played by
   * When you land a critical hit, you deal an additional 7 + Wis Mod voidic damage.  
   * When a creature is killed by a critical hit by this weapon, the creature slowly and numbly disintegrates in a strange way.  
 * +1 Elven Bow
-* The Nebulin Mask
+* [Mask of the Nebulin](https://github.com/shrinathrao97/HudsonCampaign/wiki/Mask-of-the-Nebulin)
 * The Wand of Wild Winds
 * Porting Keystone
   * A green-tinted marble-like gemstone placed in the center of a large copper coin.
   * If used with a Portal Stone, it changes the destination of the created portal to the Portal Stone memorized by this Porting Keystone.
-* Olia Forsworth’s Day Planner
-* Mask of the Spark
+* [Olia Forsworth’s Day Planner](https://github.com/shrinathrao97/HudsonCampaign/wiki/Olia-Forsworth’s-Day-Planner)
+* [Mask of the Spark](https://github.com/shrinathrao97/HudsonCampaign/wiki/Mask-of-the-Spark)
 * Axe of Everchanging
   * When the wielder is dealt Lightning, Fire, or Poison damage, the next usage of the blade deals 1d4 extra damage of that type.
   * Blade can be reversed to deal piercing damage instead.  
